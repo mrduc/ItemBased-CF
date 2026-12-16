@@ -224,5 +224,34 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Raw and processed data (recreated via download.py)
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+*.dat
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
 # Project dataset
 /data/
