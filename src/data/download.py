@@ -10,7 +10,6 @@ def main():
     root = currentFile.parents[2]
     # creating the data/raw folders
 
-    print(root)
     Path(f"{root}/data/raw").mkdir(parents=True, exist_ok=True)
 
     # downloading the data from link
