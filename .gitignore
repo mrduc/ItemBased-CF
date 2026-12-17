@@ -255,3 +255,7 @@ Thumbs.db
 
 # Project dataset
 /data/
+/results/
+/results/*
+/result/
+result/*
